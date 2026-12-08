@@ -16,8 +16,8 @@ const portfolioData = {
         {
             icono: "💻",
             titulo: "Enfoque",
-            principal: "Desarrollo Backend",
-            detalle: ".NET / C#"
+            principal: "Desarrollo Full Stack",
+            detalle: ".NET / React / TypeScript"
         },
         {
             icono: "⚡",
@@ -41,10 +41,30 @@ const portfolioData = {
     },
      { 
         nombre: ".NET", 
-        imagen: "Imagenes/dotnet.webp",
-        categoria: "Framework"
+        imagen: "Imagenes/dotnet.png",
+        categoria: "Plataforma"
     },
 
+    {
+        nombre: "React",
+        imagen: "Imagenes/react.png",
+        categoria: "Frontend"
+    },
+    {
+        nombre: "TypeScript",
+        imagen: "Imagenes/typescript.png",
+        categoria: "Lenguaje"
+    },
+    {
+        nombre: "ASP.NET",
+        imagen: "Imagenes/aspnet.png",
+        categoria: "Framework Web"
+    },
+    {
+        nombre: "API REST",
+        imagen: "Imagenes/api-rest.png",
+        categoria: "Backend"
+    },
     { 
         nombre: "SQL Server", 
         imagen: "Imagenes/sqlserver.png",
@@ -97,6 +117,45 @@ const portfolioData = {
 ],
 
     proyectos: [
+        {
+        titulo: "Brotai",
+        descripcion: "Sitio web responsive de servicios de jardinería,  orientado a la digitalización de servicios y la integración con WhatsApp.",
+
+        imagenes: [
+            "Imagenes/brotai1.png",
+            "Imagenes/brotai2.png",
+            "Imagenes/brotai3.png"
+        ],
+
+        tags: ["React", "TypeScript", "Tailwind CSS"],
+        github: ""
+    },
+    {
+        titulo: "Sublipoint",
+        descripcion: "Proyecto de comercio electrónico de indumentaria, con catálogo de productos, categorías, filtros, buscador y carrito de compras.",
+
+        imagenes: [
+            "Imagenes/sublipoint1.png",
+            "Imagenes/sublipoint2.png",
+            "Imagenes/sublipoint3.png"
+        ],
+
+        tags: ["React", "TypeScript", "Tailwind CSS", "API REST"],
+        github: ""
+    },
+    {
+        titulo: "Ruvexal Logística",
+        descripcion: "Proyecto de una aplicación Full Stack para la gestión logística, administración de clientes, seguimiento de envíos y estados de entrega.",
+
+        imagenes: [
+            "Imagenes/ruvexal1.png",
+            "Imagenes/ruvexal2.png",
+            "Imagenes/ruvexal3.png"
+        ],
+
+        tags: ["React", "TypeScript", "C#", ".NET", "SQL Server", "API REST"],
+        github: ""
+    },
     {
         titulo: "ProyectaComercio",
         descripcion: "Sistema web de gestión comercial e inventario para agro/jardinería. Permite administrar productos, ventas, compras, clientes y proveedores, con vistas diferenciadas según el rol del usuario, alertas de stock bajo y generación de reportes en PDF.",

@@ -912,38 +912,33 @@ body {
 ================================= */
 
 .proyecto-flecha {
-    position: absolute;
-
+        position: absolute;
     top: 50%;
-
-    transform:
-        translateY(-50%);
+    transform: translateY(-50%);
 
     width: 44px;
     height: 44px;
 
     display: flex;
-
     justify-content: center;
     align-items: center;
 
-    border:
-        1px solid rgba(204,105,12,0.50);
+    padding: 0;
+    line-height: 1;
 
+    border: 1px solid rgba(204,105,12,0.50);
     border-radius: 50%;
 
-    background:
-        rgba(5,5,15,0.80);
-
+    background: rgba(5,5,15,0.80);
     backdrop-filter: blur(8px);
 
     color: white;
-
-    font-size: 30px;
+    font-size: 26px;
+    font-family: Arial, sans-serif;
 
     cursor: pointer;
-
     opacity: 0;
+    z-index: 5;
 
     transition:
         opacity 0.3s ease,
@@ -963,6 +958,26 @@ body {
         rgba(204,105,12,0.80);
 }
 
+.proyecto-anterior,
+.proyecto-siguiente {
+    font-size: 0;
+}
+
+.proyecto-flecha::before {
+    content: "";
+    width: 9px;
+    height: 9px;
+    border-top: 3px solid white;
+    border-right: 3px solid white;
+}
+
+.proyecto-anterior::before {
+    transform: translateX(2px) rotate(-135deg);
+}
+
+.proyecto-siguiente::before {
+    transform: translateX(-2px) rotate(45deg);
+}
 
 .proyecto-anterior {
     left: 15px;
